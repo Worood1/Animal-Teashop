@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 782369eef13c24c778bf2d730fe5d354, type: 3}
+  m_Name: Honey
+  m_EditorClassIdentifier: Assembly-CSharp::IngredientData
+  displayName: Honey
+  category: 1
+  icon: {fileID: 3327116256587992624, guid: 395ddf84b33244e42a88079470a6f8b0, type: 3}
+  cupVisualPrefab: {fileID: 5135696009307698805, guid: 55ae0ed56549a443b93381b1d81e6e35, type: 3}
+  bonusPay: 1
+  unlockedByDefault: 1
+  unlockCost: 10
